@@ -76,7 +76,8 @@ automation:
             {{ states('switch.bwt_perla_holiday_mode') }}.
 ```
 
-Switching takes about 5–15 seconds because the integration taps through the menu.
+Switching takes about 15–30 seconds because the integration taps through the menu
+(and first unlocks the display if it has locked itself).
 If switching fails (for example an unexpected dialog on the display), the action raises an error,
 so you can add a fallback notification.
 
